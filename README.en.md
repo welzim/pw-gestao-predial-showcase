@@ -6,16 +6,6 @@ Enterprise platform by **PW System** for **Facilities Maintenance, Field Invento
 
 ---
 
-## Live Web Demo
-
-Open the live presentation environment:
-
-**[Launch PW Gestão Predial on Render](https://pw-gestao-predial.onrender.com)**
-
-> *Note: hosted on a free-tier showcase instance; the first request after idle periods may take a few seconds to wake up.*
-
----
-
 ## System Screenshots
 
 ### Master Panel & Operational View (Desktop)

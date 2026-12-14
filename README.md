@@ -6,16 +6,6 @@ Plataforma corporativa da **PW System** para **Gestão Predial, Controle de Esto
 
 ---
 
-## Demonstração Ao Vivo (Web)
-
-Acesse a aplicação web em ambiente de apresentação:
-
-**[Abrir PW Gestão Predial no Render](https://pw-gestao-predial.onrender.com)**
-
-> *Nota: por rodar em instância gratuita de demonstração, o primeiro acesso após inatividade pode levar alguns segundos para despertar o servidor.*
-
----
-
 ## Capturas do Sistema
 
 ### Painel Master & Visão Operacional (Desktop)
